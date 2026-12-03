@@ -10,7 +10,7 @@ permalink: /writers-table/
 <div class="gmd-prose">
   <p>The articles aren't exhaustive. They're designed to give you a starting point, with references for further exploration.</p>
 
-  <p>The series is complete: 36 articles across 8 phases. It's free.</p>
+  <p>The series is complete: 35 articles across 8 phases, published July<p>The series is complete: 35 articles across 8 phases. It's free.</p>ndash;September 2026. It's free.</p>
 
   <p><a href="https://stevearrants.substack.com/" class="gmd-btn gmd-btn--outline">Follow along &rarr;</a></p>
 </div>
@@ -308,7 +308,7 @@ permalink: /writers-table/
 {% endcomment %}
 
 <details class="gmd-details">
-  <summary>See the full outline &mdash; 36 articles across 8 phases</summary>
+  <summary>See the full outline &mdash; 35 articles across 8 phases</summary>
   <div class="gmd-details__body">
     <div class="gmd-syllabus">
 
@@ -319,7 +319,7 @@ permalink: /writers-table/
       <p>The psychology of the SME &middot; Review and approval workflows &middot; Documentation frameworks &middot; Information architecture &middot; Metadata and taxonomy</p>
 
       <h4>Phase 3 &middot; Content types &mdash; what you produce</h4>
-      <p>API docs 101: demystifying REST &middot; Beyond REST: OpenAPI and Swagger &middot; From Git commits to release notes &middot; Code samples and code comments &middot; Intro to UX writing &middot; Writing for everyone: accessibility &middot; Visuals that work (and don't) &middot; Diagrams as code: Mermaid and Draw.io</p>
+      <p>API docs 101: demystifying REST &middot; From Git commits to release notes &middot; Code samples and code comments &middot; Intro to UX writing &middot; Writing for everyone: accessibility &middot; Visuals that work (and don't) &middot; Diagrams as code: Mermaid and Draw.io</p>
 
       <h4>Phase 4 &middot; The modern toolchain</h4>
       <p>The shift to docs-as-code &middot; Choosing your authoring environment &middot; Enforcing style guides without being a cop &middot; Automated linting and consistency checking</p>

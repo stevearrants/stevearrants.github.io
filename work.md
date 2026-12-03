@@ -2,7 +2,7 @@
 layout: gmd-page
 title: "Work"
 eyebrow: "Portfolio"
-subtitle: "Selected client work, plus templates and review guides. The downloads stay free to use and adapt."
+subtitle: "Selected work, plus templates and review guides. The downloads stay free to use and adapt."
 description: "Documentation samples and projects"
 permalink: /work/
 redirect_from:
@@ -60,8 +60,8 @@ redirect_from:
 
   <div class="gmd-card">
     <span class="gmd-tag">Excel</span>
-    <h3>Documentation Project Plan Workbook and sample.</h3>
-    <p>This workbook and the sample workbook are the companions to the article "Writing a Documentation Project Plan" by Steve Arrants.</p>
+    <h3>Documentation Project Plan Workbook and Sample</h3>
+    <p>A blank workbook for planning a documentation project, plus a filled-in sample.</p>
     <a class="gmd-textlink" href="/store/Documentation-Project-Plan-Workbook.xlsx">Download workbook &rarr;</a>
      <a class="gmd-textlink" href="/store/Documentation-Project-Plan-Workbook-Sample.xlsx">   Download sample &rarr;</a>
   </div>
