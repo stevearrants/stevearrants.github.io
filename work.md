@@ -61,7 +61,7 @@ redirect_from:
   <div class="gmd-card">
     <span class="gmd-tag">Excel</span>
     <h3>Documentation Project Plan Workbook and Sample</h3>
-    <p>A blank workbook for planning a documentation project, plus a filled-in sample.</p>
+    <p>A blank workbook for planning a documentation project, plus a filled-in sample. See <a href="https://stevearrants.substack.com/p/writing-a-documentation-project-plan" target="_blank">Writing a Documentation Project Plan</a> for more information. </p>
     <a class="gmd-textlink" href="/store/Documentation-Project-Plan-Workbook.xlsx">Download workbook &rarr;</a>
      <a class="gmd-textlink" href="/store/Documentation-Project-Plan-Workbook-Sample.xlsx">   Download sample &rarr;</a>
   </div>
