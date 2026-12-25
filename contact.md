@@ -2,7 +2,7 @@
 layout: gmd-page
 title: "Say Hello"
 eyebrow: "Contact"
-subtitle: "I retired on December 1, 2026, and no longer take consulting clients or projects. My email stays open, and I read what comes in."
+subtitle: "I retired on December 1, 2026. My email stays open, and I read what comes in."
 description: "How to reach Steve Arrants, retired technical writer"
 permalink: /contact/
 ---

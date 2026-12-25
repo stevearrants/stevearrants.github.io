@@ -4,7 +4,7 @@ title: Green Mountain Docs
 status: "Retired · December 2026"
 headline: "Forty years of documentation work, now on my own schedule."
 eyebrow: "Steve Arrants · South Burlington, Vermont"
-subtitle: "I retired on December 1, 2026, after forty years of technical writing. Green Mountain Docs is closed, and I no longer take consulting clients or projects. The work samples, the templates, and the Writers' Table stay online, free to use."
+subtitle: "I retired on December 1, 2026, after forty years of technical writing. Green Mountain Docs is closed. The work samples, the templates, and the Writers' Table stay online, free to use."
 description: "Steve Arrants, retired technical writer. Forty years of documentation work, free templates and review guides, and the Writers' Table series on technical writing."
 cta-primary-label: "Subscribe on Substack"
 cta-primary-url: "https://stevearrants.substack.com/"

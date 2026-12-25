@@ -27,6 +27,7 @@ footer-status: "Retired December 2026"
 
 navbar-links:
   About: "about"
+  Contact: "contact"
   What I Did: "services"
   Work: "work"
   Substack: "https://stevearrants.substack.com/"
@@ -37,7 +38,6 @@ navbar-links:
 #   Resume   — merged into /about
 #   Expertise— renamed to Services, then to What I Did (retirement, Dec 2026)
 #   Portfolio— renamed to Work
-#   Contact  — reachable via the "Get in touch" buttons on page layouts
 
 ################
 # --- Logo --- #

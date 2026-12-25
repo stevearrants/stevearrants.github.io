@@ -14,7 +14,7 @@ permalink: /about/
 
   <p>The gap between what engineers build and what users understand starts as a thinking problem. My job was to close that gap: understand how something works, understand what users need to know, and connect the two in the simplest, most durable way I could.</p>
 
-  <p>I retired on December 1, 2026, after forty years in technical writing. Green Mountain Docs closed the same day. I no longer take consulting clients or projects.</p>
+  <p>I retired on December 1, 2026, after forty years in technical writing. Green Mountain Docs closed the same day.</p>
 
   <p>I led editorial teams, built documentation systems from scratch, managed content migrations, and mentored writers who now lead documentation organizations of their own. On every engagement I looked past the words to the system: how the documentation would scale, how it would stay current, and how it fit the tools the team already used. In the last few years I added AI-assisted workflows where they helped and left them out where they added noise. I cared about documentation that works: findable, accurate, and written for the person who needs it.</p>
 </div>
