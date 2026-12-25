@@ -51,7 +51,7 @@ permalink: /contact/
       <dd>South Burlington, Vermont</dd>
 
       <dt>Status</dt>
-      <dd>Retired December 2026. Not taking clients or projects.</dd>
+      <dd>Retired December 2026.</dd>
     </dl>
   </div>
 
